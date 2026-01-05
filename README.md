@@ -11,7 +11,7 @@ A file list program that supports multiple storage, powered by Gin and Solidjs.
 
 ## 安装注意
  * 默认用户：`admin`,默认密码：`A4P5x0tW`
-openlist * 安装前先去【控制台】→【应用程序】→【Web服务器】→【☑️启用Web服务器】，不要更改默认80端口
+ * 安装前先去【控制台】→【应用程序】→【Web服务器】→【☑️启用Web服务器】，不要更改默认80端口
  * 忘记密码，进入shell，运行命令 `$(getcfg openlist Install_Path -f /etc/config/qpkg.conf)/openlist --force-bin-dir admin set 123456`
  * 设置用户admin的新密码为123456
 
