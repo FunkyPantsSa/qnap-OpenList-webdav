@@ -1,11 +1,11 @@
-# 多云盘挂载集成工具 for QNAP
-### Alist webdav for QNAP
+# OpenList for QNAP
+### OpenList webdav for QNAP
 A file list program that supports multiple storage, powered by Gin and Solidjs.
 
 
 
 ## 介绍
-一款支持多种网络存储、挂载本地存储、阿里云盘、百度网盘、OneDrive、Google Drive 等,支持网页浏览和 WebDAV 的文件列表程序。
+基于[OpenList](https://github.com/OpenListTeam/OpenList/)  封装一款qnap插件。支持多种网络存储、挂载本地存储、阿里云盘、百度网盘、OneDrive、Google Drive 等,支持网页浏览和 WebDAV 的文件列表程序。
 
 
 
@@ -14,9 +14,10 @@ A file list program that supports multiple storage, powered by Gin and Solidjs.
  * 安装前先去【控制台】→【应用程序】→【Web服务器】→【☑️启用Web服务器】，不要更改默认80端口
  * 忘记密码，进入shell，运行命令 `$(getcfg openlist Install_Path -f /etc/config/qpkg.conf)/openlist --force-bin-dir admin set 123456`
  * 设置用户admin的新密码为123456
+ * 安装后请及时修改默认密码
 
  ## v4.1.9
- * 基于4.1.9构建
+ * 基于[OpenList](https://github.com/OpenListTeam/OpenList/) 4.1.9版本构建
 
 
 
@@ -67,6 +68,13 @@ A file list program that supports multiple storage, powered by Gin and Solidjs.
 * 挂载URL：http://127.0.0.1:5244/dav/aliyundrive
 
 
+## todo
+
+ * 默认图标修改
+ * 增加更优雅的数据库初始化方式。
+ * 构建教程
+ * 自动打包
+
 
 ## 开源声明
  1. 本软件为免费开源项目，无任何形式的盈利行为。
@@ -75,3 +83,10 @@ A file list program that supports multiple storage, powered by Gin and Solidjs.
  4. 本软件仅做流量转发，不拦截、存储、篡改任何用户数据。
  5. 严禁使用本软件进行盈利、损坏官方、散落任何违法信息等行为。
  6. 本软件不作任何稳定性的承诺，如因使用本软件导致的文件丢失、文件破坏等意外情况，均与本软件无关。
+
+## 贡献者
+
+ * 衷心感谢原项目 [AlistGo/alist](https://github.com/AlistGo/alist) 的作者 [Xhofe](https://github.com/Xhofe) 及所有其他贡献者。 
+ * 衷心感谢OpenList项目 [OpenList](https://github.com/OpenListTeam/OpenList/) 
+ * 衷心感谢qnap-alist-webdav项目 [qnap-alist-webdav](https://github.com/iranee/qnap-alist-webdav) 
+
